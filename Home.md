@@ -30,6 +30,7 @@ install.packages("ggpubr")
 
 ```
 Create Folder in documents as Geomundus_2022 and download point clouds into folder.
+
 Download Point Clouds from these links: 
 
 Forest Point Cloud:  https://1drv.ms/u/s!As9TZwzCoc9RgiomVlZBRLSr9Yun?e=EWcj0X
