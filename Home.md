@@ -4,8 +4,8 @@ Welcome to the Geomundus workshop on UAS LiDAR - "Brief Look into UAS LiDAR Coll
 
 
 Workshop Plans
-- Overview of UAS LiDAR
+- Overview of UAS LiDAR = 15 min
 - Drone Flight  = 50 min 
-- Processing Overview = 10
-- Tree Metrics Practical = 20 min
+- Processing Overview = 5 min
+- Tree Metrics Practical = 30 min
 - Agriculture (winter wheat) Practical = 20 min
