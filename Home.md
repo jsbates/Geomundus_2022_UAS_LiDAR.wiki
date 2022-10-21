@@ -15,6 +15,7 @@ If you can, please install R, Rstudio and the following packages:
 R: https://cran.r-project.org/bin/windows/base/
 Rstudio:  https://www.rstudio.com/products/rstudio/download/
 
+Use below code in Rstuidio to install the needed packages:
 ```
 install.packages("lidR")
 install.packages("shiny")
