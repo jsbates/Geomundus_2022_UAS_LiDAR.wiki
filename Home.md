@@ -4,7 +4,7 @@ Welcome to the Geomundus workshop on UAS LiDAR - "Brief Look into UAS LiDAR Coll
 
 
 Workshop Plans
-- Overview of UAS LiDAR = 15 min
+- Overview of UAS LiDAR and Flight Plan = 15 min
 - Drone Flight  = 50 min 
 - Processing Overview = 5 min
 - Tree Metrics Practical = 30 min
