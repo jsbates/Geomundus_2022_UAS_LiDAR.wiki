@@ -12,6 +12,6 @@ Workshop Plans
 
 
 
-![](https://github.com/jsbates/Geomundus_2022_UAS_LiDAR/blob/main/Workshop_Figures/HPDRONEs.png)
+![](https://github.com/jsbates/Geomundus_2022_UAS_LiDAR/blob/main/Workshop_Figures/HPdrones_crop.png)
 https://store.hp-drones.com/pt/
 
