@@ -9,3 +9,9 @@ Workshop Plans
 - Processing Overview = 5 min
 - Tree Metrics Practical = 30 min
 - Agriculture (winter wheat) Practical = 20 min
+
+
+
+![](https://github.com/jsbates/Geomundus_2022_UAS_LiDAR/blob/main/Workshop_Figures/HPDRONEs.png)
+https://store.hp-drones.com/pt/
+
